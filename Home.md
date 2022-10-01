@@ -8,4 +8,4 @@
 - #### 🏓 [Game](https://github.com/GunGonGamLeeLee/ft_transcendence/wiki/Game)
 
 ### Study
-- #### [용어](링크)
+- #### [예시 - 용어](링크)
