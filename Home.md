@@ -1,7 +1,7 @@
 # ft_transcendence
 
 ### 🗃  Reference
-#### 🚨 Security concerns
-#### 👤 User Account
-#### 📨 Chat
-#### 🏓 Game
+- #### 🚨 Security concerns
+- #### 👤 User Account
+- #### 📨 Chat
+- #### 🏓 Game
