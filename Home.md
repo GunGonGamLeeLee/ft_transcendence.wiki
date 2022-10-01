@@ -6,3 +6,6 @@
 - #### 👤 [User Account](https://github.com/GunGonGamLeeLee/ft_transcendence/wiki/User-Account)
 - #### 📨 [Chat](https://github.com/GunGonGamLeeLee/ft_transcendence/wiki/Chat)
 - #### 🏓 [Game](https://github.com/GunGonGamLeeLee/ft_transcendence/wiki/Game)
+
+### Study
+- #### [용어](링크)
