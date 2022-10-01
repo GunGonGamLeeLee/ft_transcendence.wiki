@@ -8,7 +8,7 @@
 - #### 🏓 [Game](https://github.com/GunGonGamLeeLee/ft_transcendence/wiki/Game)
 
 ### Study
-- #### [예시 - 용어](링크)
+- #### [용어(예시)](링크)
 
 ### Problem
 - #### [Database - primary key numeric vs string](https://github.com/GunGonGamLeeLee/ft_transcendence/wiki/Problem/Database-primary-key-numeric-vs-string)
