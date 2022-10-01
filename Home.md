@@ -1,6 +1,7 @@
 # ft_transcendence
 
 ### 🗃 Reference
+> 참고자료
 
 - #### 🚨 [Security concerns](https://github.com/GunGonGamLeeLee/ft_transcendence/wiki/Security-concerns)
 - #### 👤 [User Account](https://github.com/GunGonGamLeeLee/ft_transcendence/wiki/User-Account)
