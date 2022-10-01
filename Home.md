@@ -9,3 +9,6 @@
 
 ### Study
 - #### [예시 - 용어](링크)
+
+### Problem
+- #### [Database - primary key numeric vs string](https://github.com/GunGonGamLeeLee/ft_transcendence/wiki/problem/Database/primary-key-numeric-vs-string)
