@@ -9,7 +9,3 @@
 
 ### Study
 - #### [용어(예시)](링크)
-
-### Problem
-- #### [Database - primary key numeric vs string](https://github.com/GunGonGamLeeLee/ft_transcendence/wiki/Problem/Database-primary-key-numeric-vs-string)
-- #### [UserState of FriendsList - storing in database vs using dm socket]
